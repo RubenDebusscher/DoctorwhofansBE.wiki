@@ -4,6 +4,7 @@ On this page, you'll find a brief summary of all functionality on [Doctorwhofans
 * **Menu** can be used entirely with **keyboard**.
 * **accessible** mode reduces styling.
 * Images can be removed.
+* Font-size can be adjusted
 
 ***
 
@@ -15,7 +16,7 @@ On this page, you'll find a brief summary of all functionality on [Doctorwhofans
 * **Kalendar** with events,airdates and birthdays.
 * Easy **contact form** that sends the mail for you.
 * **Quotes** and **videos** page.
-* **Unique spoiler mode** (hiding spoilers by default, only 1 click away.
+* **Unique spoiler mode** (hiding spoilers by default, only 1 click away).
 * **News** page.
 
 ***
@@ -24,3 +25,5 @@ On this page, you'll find a brief summary of all functionality on [Doctorwhofans
 * Looking for something? there is a **search box** in your top corner.
 * **Dutch** and **English** content.
 * **Continue** where you left of, thanks to **sessions** .
+* **Episodes** and **Characters** have a section dedicated on notable quotes belonging to them.
+* **Episodes** will get download links for their **subtitles**
