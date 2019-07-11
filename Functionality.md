@@ -2,7 +2,7 @@ On this page, you'll find a brief summary of all functionality on [Doctorwhofans
 
 # Accesibility
 * **Menu** can be used entirely with **keyboard**.
-* **accessible** mode reduces styling.
+* **Accessible** mode reduces styling.
 * **Images** can be removed.
 * **Font-size** can be adjusted
 
