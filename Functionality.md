@@ -3,8 +3,8 @@ On this page, you'll find a brief summary of all functionality on [Doctorwhofans
 # Accesibility
 * **Menu** can be used entirely with **keyboard**.
 * **accessible** mode reduces styling.
-* Images can be removed.
-* Font-size can be adjusted
+* **Images **can be removed.
+* **Font-size** can be adjusted
 
 ***
 
@@ -15,7 +15,7 @@ On this page, you'll find a brief summary of all functionality on [Doctorwhofans
 * **Print** mode removes styling and unneeded elements, so only real content will be printed.
 * **Kalendar** with events, airdates and birthdays.
 * Easy **contact form** that sends the mail for you.
-* **Quotes** and **videos** page.
+* **Quotes** and **Videos** page.
 * **Unique spoiler mode** (hiding spoilers by default, only 1 click away).
 * **News** page.
 
